@@ -3,9 +3,15 @@
 <br>
 
 ## 💫 About Me:
-<img align="right" alt="Coding" width="270" src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif">
+<img align="right" alt="Coding" width="250" src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif">
 
-* 🎓 Second-Year B.Tech CSE Student at SOA University (ITER)<br>* 💻 Passionate about Web Development & Artificial Intelligence<br>* 🚀 Skilled in Java, Python, SQL, HTML/CSS & Data Structures and Algorithms<br>* 🧠 Strong focus on Problem Solving and building core CS fundamentals<br>* 🛠️ Love building practical prototypes and turning ideas into real-world solutions<br>* 📜 Infosys Certified Front-End Developer & Oracle Cloud AI Foundations Associate<br>* 🤝 Open to internships, collaborations, and exciting tech opportunities<br>
+* 🎓 Second-Year B.Tech CSE Student at SOA University (ITER)
+*  💻 Passionate about Web Development & Artificial Intelligence
+*  🚀 Skilled in Java, Python, SQL, HTML/CSS & Data Structures and Algorithms
+*  🧠 Strong focus on Problem Solving and building core CS fundamentals
+*  🛠️ Love building practical prototypes and turning ideas into real-world solutions
+*  📜 Infosys Certified Front-End Developer & Oracle Cloud AI Foundations Associate
+*  🤝 Open to internships, collaborations, and exciting tech opportunities<br>
 
 
 ## 🌐 Socials:
