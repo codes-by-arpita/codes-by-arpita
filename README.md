@@ -11,7 +11,8 @@
 *  🧠 Strong focus on Problem Solving and building core CS fundamentals
 *  🛠️ Love building practical prototypes and turning ideas into real-world solutions
 *  📜 Infosys Certified Front-End Developer & Oracle Cloud AI Foundations Associate
-*  🤝 Open to internships, collaborations, and exciting tech opportunities<br>
+*  🤝 Open to internships, collaborations, and exciting tech opportunities
+  <br><br>
 
 
 ## 🌐 Socials:
